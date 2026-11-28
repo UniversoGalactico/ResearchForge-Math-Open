@@ -1,0 +1,18 @@
+{
+  "affine_bank.json": "f9afffd467b1a3783182b1aed9bdc250696620315e67c301a8ba18c227b085a7",
+  "boolean_bank.json": "9f575cb1c242cb1cfbfdbb2bf6f7cf8f4f7828d69e28985e083ff4286b489cae",
+  "concepts.json": "713979e562b91bdad934a53fc282f4591448e317a5159c03dbd5950b1b113400",
+  "crt_m280_replay.json": "038587372da133d709f1c4c5bf95b4c37d7726c5b05cb06c730e8db4a1abc1c0",
+  "hybrid_large.json": "c090ceba103002972ae12605f576a4b99d2916eef0670755fbb37fbe098db598",
+  "hybrid_padic.json": "561eab8f037015763d003f75c49a27c1db0392677216c1e1452465c5f8a6a7f0",
+  "ideal_cases.json": "64310a36cdfaf2c89e25ff420f198342010861223a99d03f1e9142739d8909d1",
+  "linear_bank.json": "064ca2a02807ba26f5bf1df1179eb450f6df392de6933bc3ff7236aa27faf0ef",
+  "observation.json": "e5b973c53426f083af430aef2350fd66fd03ddef17e52884271b15afc42ca3cb",
+  "pipeline.json": "39550f49bfcd43180adc109b826b5b804d3056076a777f496758c17d5447f812",
+  "prime_layers.json": "ceab6fbbcca6494338e5d97789616ddac82a03026fb4ffb16d0381ece131dd08",
+  "ranked.json": "b5d20085701c3c3f091d62316b7f283cf01ef69a974cb05bae147e066016fc7f",
+  "rooted_best_alternation.json": "cadae667cebfb43ac2995ea6abd498b68433e6497a50c0eddfae6819865de793",
+  "rooted_compact.json": "56b577978ce3d6168ff147772c80868dc2f00f53fba34ffbdc36bc6d5b13ff4b",
+  "rooted_hunt.json": "22bcda5f907db894cc56c6a5fca54ac9b3c4b68f78708b9a6c4b49bdfc3e43f6",
+  "weighted_bank.json": "02651fadbd09aab849a0f258d783ee95584ea97a0f772e84671f00f32e5245b2"
+}

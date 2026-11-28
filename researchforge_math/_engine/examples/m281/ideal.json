@@ -1,0 +1,213 @@
+[
+  {
+    "variables": 2,
+    "premises": [
+      {
+        "polynomial": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            1,
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "power": 1
+      },
+      {
+        "polynomial": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            -1,
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "power": 1
+      }
+    ],
+    "goal": {
+      "polynomial": [
+        [
+          1,
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          -1,
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "power": 2
+    },
+    "degree": 3,
+    "extra_weight": 2
+  },
+  {
+    "variables": 1,
+    "premises": [
+      {
+        "polynomial": [
+          [
+            1,
+            [
+              2
+            ]
+          ]
+        ],
+        "power": 1
+      }
+    ],
+    "goal": {
+      "polynomial": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "power": 1
+    },
+    "degree": 3,
+    "extra_weight": 2
+  },
+  {
+    "variables": 1,
+    "premises": [
+      {
+        "polynomial": [
+          [
+            2,
+            [
+              1
+            ]
+          ]
+        ],
+        "power": 2
+      }
+    ],
+    "goal": {
+      "polynomial": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "power": 1
+    },
+    "degree": 2,
+    "extra_weight": 1
+  },
+  {
+    "variables": 1,
+    "premises": [
+      {
+        "polynomial": [
+          [
+            6,
+            [
+              1
+            ]
+          ]
+        ],
+        "power": 2
+      }
+    ],
+    "goal": {
+      "polynomial": [
+        [
+          1,
+          [
+            1
+          ]
+        ]
+      ],
+      "power": 1
+    },
+    "degree": 2,
+    "extra_weight": 1
+  },
+  {
+    "variables": 2,
+    "premises": [
+      {
+        "polynomial": [
+          [
+            1,
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "power": 1
+      },
+      {
+        "polynomial": [
+          [
+            1,
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "power": 1
+      }
+    ],
+    "goal": {
+      "polynomial": [
+        [
+          1,
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "power": 2
+    },
+    "degree": 3,
+    "extra_weight": 1
+  },
+  {
+    "variables": 1,
+    "premises": [],
+    "goal": {
+      "polynomial": [],
+      "power": 2
+    },
+    "degree": 1,
+    "extra_weight": 0
+  }
+]

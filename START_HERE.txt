@@ -1,0 +1,17 @@
+RESEARCHFORGE MATH — EMPEZÁ AQUÍ / START HERE
+Versión candidata / Release candidate 3.75.0rc3.
+
+1. Extraé todo el ZIP / Extract the entire ZIP.
+2. Abrí / Open: START_HERE.md (texto bilingüe / bilingual guide).
+3. Necesitás Python 3.11+ / Requires Python 3.11+.
+4. Abrí / Open START_RESEARCHFORGE.py with Python.
+   O abrí una terminal en la carpeta extraída / Or open a terminal in the extracted folder:
+   Windows:      py -3 -B -m researchforge_math studio
+   macOS/Linux:  python3 -B -m researchforge_math studio
+5. Sin ventana / No graphical display? Replace studio with guide.
+   Diagnostic / Diagnóstico: replace studio with checkup --self-test.
+6. Ejemplo / Example: Product divisibility, then Analyze. Expected m=4,x=y=2.
+
+No AI, account, or network needed after obtaining the package and Python.
+No se necesita IA, cuenta ni red después de obtener el paquete y Python.
+Windows and macOS instructions not yet tested; Linux/Python 3.13 tested.

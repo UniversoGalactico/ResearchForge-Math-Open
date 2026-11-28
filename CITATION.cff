@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the exact version, artifact hash and mathematical sources. AI-assisted development; not peer reviewed."
+title: "ResearchForge Math"
+type: software
+version: "3.75.0rc3"
+authors:
+  - name: "ResearchForge Math contributors"
+license: MIT

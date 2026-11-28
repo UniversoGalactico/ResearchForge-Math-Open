@@ -1,0 +1,63 @@
+{
+  "toolchain_version": "4.36.0",
+  "historical_declarations": 167,
+  "new_declarations": 395,
+  "requests": 321,
+  "requests_sha256": "508414fb3007d7594ad772298610231d0c7d4df345c27e687b01250f128c964c",
+  "files": [
+    {
+      "file": "Principles.lean",
+      "historical": true,
+      "sha256": "3d583e5193af4ce22f1ba26b62012413c657f414db171a7f3dd22bf69bc344dd",
+      "expected": 4
+    },
+    {
+      "file": "BooleanBank.lean",
+      "historical": true,
+      "sha256": "dcb3713357430635b70ca368c3d287a69660d3c050fe6a2efac0e98f145f8004",
+      "expected": 35
+    },
+    {
+      "file": "RescuedModular.lean",
+      "historical": true,
+      "sha256": "082e825a6822a7fa0b765eb29288f64dd36ce39943b4ffcb879482d012e8f676",
+      "expected": 120
+    },
+    {
+      "file": "PolynomialIdeal.lean",
+      "historical": true,
+      "sha256": "a6691a591d4696bbdaa72d31e40225cc8345af83d3e4d4d230e8b68ffdd4f325",
+      "expected": 8
+    },
+    {
+      "file": "CRT.lean",
+      "historical": false,
+      "sha256": "dc08c903b79b8faf810df788690f414914d2e268719f285f104941a6689a79e3",
+      "expected": 134
+    },
+    {
+      "file": "Valuation.lean",
+      "historical": false,
+      "sha256": "320bf21144232d79bdb39f4671384987344502e5389137b68a52e94c1914711c",
+      "expected": 80
+    },
+    {
+      "file": "Sharp.lean",
+      "historical": false,
+      "sha256": "37cebbf616c9c8d41919895250e88f46a68a1e86a5caaadce0d835b8102a2775",
+      "expected": 80
+    },
+    {
+      "file": "Cuts.lean",
+      "historical": false,
+      "sha256": "97dfdb1a502cd3d4a7cd430ebd4158dc5deea72c0cae01879266831b9c3912ea",
+      "expected": 101
+    }
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "limitations": "The source hashes identify the exact literal statements. The external Lean toolchain must be trusted separately. Not a formalization of every bank theorem or GTRE T6."
+}

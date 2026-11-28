@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchforge-math"
+version = "3.75.0rc3"
+description = "Local exact mathematical exploration and certificate replay"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+# Proposed final metadata. Applicable only once the authorized root LICENSE is supplied.
+license = "MIT"
+license-files = ["LICENSE", "researchforge_math/_engine/LICENSE"]
+
+[project.scripts]
+researchforge-math = "researchforge_math.cli:main"
+
+[tool.setuptools]
+packages = ["researchforge_math"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+researchforge_math = ["engine_manifest.json", "examples/*.json", "_engine/*", "_engine/tools_m*/*.py", "_engine/examples/m281/*.json", "_engine/formal/m281/*.lean", "_engine/tests/m*/*.py"]

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Manual de investigación | ResearchForge Math</title><style>*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;font:1rem/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172637;background:#f5f7fa}a{color:#075985;text-underline-offset:.18em}a:focus-visible{outline:3px solid #b45309;outline-offset:4px}header{background:#122d40;color:#f5f8fc;padding:1.35rem max(1rem,calc((100% - 76rem)/2));}header strong{display:block;font-size:1.35rem;letter-spacing:.01em}header p{margin:.15rem 0 0;color:#d5e4f1;font-size:.9rem}nav{max-width:76rem;margin:auto;padding:1rem;display:flex;gap:.65rem;flex-wrap:wrap}nav a{font-weight:600;padding:.35rem .7rem;border-radius:.4rem;background:white;border:1px solid #cbd5e1;text-decoration:none}nav a[aria-current=page]{background:#dbeafe;border-color:#597a96}main{max-width:56rem;margin:0 auto 3rem;padding:1.5rem clamp(1rem,4vw,3rem) 3rem;background:#fff;border:1px solid #d7e0e9;border-radius:.8rem}h1,h2,h3{line-height:1.25;color:#15334a;overflow-wrap:anywhere}h1{font-size:clamp(1.75rem,4vw,2.5rem);margin:.35rem 0 1.3rem}h2{font-size:1.5rem;border-top:1px solid #dbe3ea;padding-top:1.5rem;margin-top:2.4rem}h3{font-size:1.15rem}p,li{max-width:76ch}pre{overflow-x:auto;white-space:pre;background:#edf2f7;border-left:4px solid #41657d;padding:1rem;border-radius:.35rem;color:#142d3d;font-size:.89rem;line-height:1.5}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}p code,li code,td code{background:#edf2f7;padding:.1rem .25rem;border-radius:.25rem}pre code{overflow-wrap:normal}table{width:100%;border-collapse:collapse;display:block;overflow:auto;font-size:.94rem}th,td{padding:.65rem;border-bottom:1px solid #d7e0e9;text-align:left;vertical-align:top}th{background:#e8f0f6}aside{background:#edf4f9;border:1px solid #c4d8e8;border-radius:.5rem;padding:.75rem 1rem;margin-bottom:1.5rem}aside p{margin:0 0 .4rem;font-weight:650}aside ul{margin:.2rem 0;padding-left:1.2rem;columns:2}footer{max-width:56rem;margin:1rem auto;padding:0 1rem 2rem;color:#40566c;font-size:.9rem} .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:1rem;z-index:10} @media(max-width:600px){main{margin:0 .5rem 1rem;padding:1rem;border-radius:.3rem}aside ul{columns:1}nav{padding:.6rem}nav a{padding:.3rem .5rem}th,td{padding:.45rem}} @media print{header,nav,footer,.skip,aside{display:none}body{background:white}main{border:0;margin:0;max-width:none;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}h2,h3{break-after:avoid}a{color:inherit}table{display:table}}</style></head><body><a class="skip" href="#main">Skip / Ir al contenido</a><header><strong>ResearchForge Learning</strong><p>3.75.0rc3 · Learning / Aprendizaje · Offline</p></header><nav aria-label="Navigation / Navegación"><a href="index.html">Inicio / Home</a><a href="curso.html">Español</a><a href="course.html">English</a><a href="investigacion.html" aria-current="page">Manual ES</a><a href="research.html">Handbook EN</a><a href="science.html">Validation</a><a href="operations.html">40 modes</a><a href="teaching.html">Teaching</a></nav><main id="main"><h1>Manual para investigación reproducible</h1><aside aria-label="Contents / Contenido"><p>Contenido / Contents</p><ul><li><a href="#section-1">Elegí el motor por el problema, no por el número de hipótesis</a></li><li><a href="#section-2">Protocolo de una investigación</a></li><li><a href="#section-3">Niveles de evidencia (no son un ranking de dificultad)</a></li><li><a href="#section-4">Plantilla para registrar un hallazgo</a></li><li><a href="#section-5">Cómo comparar herramientas y colaborar</a></li></ul></aside>
+<p><strong>Manual de la versión candidata.</strong> Complementa el <a href="curso.html">curso</a>. No reemplaza la revisión matemática de un problema ni una licencia de publicación.</p>
+<h2 id="section-1">Elegí el motor por el problema, no por el número de hipótesis</h2>
+<table>
+<thead>
+<tr>
+<th>Pregunta</th>
+<th>Operaciones</th>
+<th>Alcance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>¿Qué regularidades tienen mis datos?</td>
+<td><code>campaign</code>, <code>freeze</code>, <code>audit</code>, <code>refine</code></td>
+<td>Registros finitos; no prueba universal</td>
+</tr>
+<tr>
+<td>¿Son suficientes mis variables observables?</td>
+<td><code>observe</code>, <code>concept</code>, <code>threshold</code>, <code>alternation</code></td>
+<td>Obstrucción relativa a los registros o vocabulario certificado</td>
+</tr>
+<tr>
+<td>¿Una congruencia fija implica otra?</td>
+<td><code>crt</code>, <code>modular</code>, <code>periodic</code></td>
+<td>Enunciado literal; certificado o inconclusión</td>
+</tr>
+<tr>
+<td>¿Qué divisibilidades se cumplen para m arbitrario?</td>
+<td><code>divisibility</code>, <code>linear</code>, <code>affine</code>, <code>weighted</code>, <code>valuation</code>, <code>sharp</code></td>
+<td>Gramáticas soportadas, enteros y m≥2</td>
+</tr>
+<tr>
+<td>¿Qué hipótesis son redundantes?</td>
+<td><code>basis</code>, <code>discover</code>, <code>ranked</code>, <code>gaps</code>, <code>minimum-modulus</code></td>
+<td>Banco completo y vocabulario especificado</td>
+</tr>
+<tr>
+<td>¿Existe una identidad polinómica de prueba?</td>
+<td><code>ideal</code>, <code>prove</code>, <code>prove-batch</code></td>
+<td>Identidades o cortes acotados; ausencia de prueba no equivale a falsedad</td>
+</tr>
+<tr>
+<td>¿Qué pasa con dobles estrellas de raíz cero?</td>
+<td><code>rooted-*</code>, <code>hybrid</code>, <code>hybrid-padic</code>, <code>gtc-dataset</code></td>
+<td>Caso restringido; T6 previo cuando corresponde, no GTC</td>
+</tr>
+</tbody>
+</table>
+<p>El <a href="operations.html">índice de 40 operaciones</a> y el laboratorio dan ejemplos de cada modo. No hace falta dominar todos. Ejecutá <code>python -B -m researchforge_math describe NOMBRE</code> para inspeccionar un modo y <code>python -B -m researchforge_math lab --list</code> para listar las recetas. Para una receta avanzada, empezá con el ejemplo y modificá una sola variable cada vez. Consultá <a href="compatibility.html">compatibilidad</a> para componer solicitudes grandes.</p>
+<h2 id="section-2">Protocolo de una investigación</h2>
+<ol>
+<li><strong>Formalizá.</strong> Escribí cuantificadores, dominio, hipótesis y conclusión. Identificá cómo se traduce cada símbolo al formato aceptado. Si no hay traducción exacta, no afirmes que el resultado resuelve el problema original.</li>
+<li><strong>Diseñá.</strong> Registrá semillas, generación de ejemplos, fuentes de etiquetas, presupuestos y criterios de exclusión. Reservá datos nuevos antes de mirar resultados, cuando corresponda.</li>
+<li><strong>Descubrí.</strong> Ejecutá el motor apropiado. Guardá el JSON original, sin modificarlo, incluidos desconocidos y vacuidad.</li>
+<li><strong>Atacá.</strong> Buscá testigos negativos, casos degenerados (cero, negativos, primos pequeños, módulos compuestos) y suposiciones eliminables. Para minimalidad, exigí certificado completo, no solo el primer testigo observado.</li>
+<li><strong>Reproducí.</strong> Guardá entradas, banco si corresponde, salida, versión y huellas. Usá <code>verify</code>; después <code>science</code> donde se soporte. No confíes en todos los campos descriptivos por el mero hecho de que el verificador nativo acepte el certificado.</li>
+<li><strong>Interpretá.</strong> Leé el alcance, la cobertura, el estado del auditor y los límites. Separá matemáticas demostradas, observaciones, hipótesis, inferencias y resultados no resueltos.</li>
+<li><strong>Comunicá.</strong> Escribí una prueba humana o formal cuando corresponda; citá trabajos anteriores y reconocé la asistencia de IA. Solicitá reproducción externa antes de declarar novedad o solidez general.</li>
+</ol>
+<h2 id="section-3">Niveles de evidencia (no son un ranking de dificultad)</h2>
+<ul>
+<li><strong>Muestra finita:</strong> el resultado vale para los registros o la caja indicada. No acredita etiquetas ni universalidad.</li>
+<li><strong>Testigo explícito:</strong> comprobar premisa verdadera y conclusión falsa basta para refutar un enunciado universal bien traducido.</li>
+<li><strong>Certificado exacto:</strong> se aplica al lenguaje y supuestos declarados. Puede estar condicionado a un teorema anterior.</li>
+<li><strong>Contraste independiente:</strong> comprobar si el método alternativo es completo o acotado. <code>REFERENCE_PARTIAL</code>, <code>UNKNOWN_*</code> y discrepancias nunca equivalen a aprobación universal.</li>
+<li><strong>Prueba Lean literal:</strong> exportar no es verificar; identificar versión, archivo, axiomas y resultado del núcleo. Una prueba formal no valida por sí sola una traducción informal distinta.</li>
+<li><strong>Revisión externa:</strong> alguien ajeno al desarrollo examina el razonamiento, la traducción y la evidencia. Todavía no se realizó en este candidato.</li>
+</ul>
+<p>El verificador científico usa <code>reference.status</code>, <code>claim_scope</code> y <code>coverage</code>. Consultá <a href="science.html">Validación científica</a> para estados y códigos de salida. Los límites de trabajo no son medidas comparables de velocidad entre operaciones. El proceso principal también consume recursos. El sistema no es un sandbox de seguridad.</p>
+<h2 id="section-4">Plantilla para registrar un hallazgo</h2>
+<p>Copiá <a href="experiment.html">EXPERIMENT_TEMPLATE.md</a> y completala antes y después de ejecutar. No reemplaces incertidumbre por una cifra subjetiva de confianza. No afirmes «nuevo teorema» sin buscar antecedentes. Si se conoce un resultado, distinguí redescubrimiento, implementación, generalización y teorema original.</p>
+<p><strong>Ejemplo de conclusión correcta:</strong> «En el banco literal de tres predicados de divisibilidad, la implicación m | xy ⇒ (m | x o m | y) es falsa. El certificado encuentra módulo mínimo 4. Reproduje el testigo y el certificado; no afirmo originalidad de esta observación elemental».</p>
+<p><strong>Ejemplo de conclusión incorrecta:</strong> «ResearchForge demostró que todos los productos se comportan así porque probó un millón de hipótesis».</p>
+<h2 id="section-5">Cómo comparar herramientas y colaborar</h2>
+<p>ResearchForge usa métodos especializados; no debe venderse como sustituto de un sistema general de álgebra computacional o de un asistente de pruebas. Para comparar, fijá un dominio común, las mismas entradas, límites de recursos, versiones y criterio de éxito; informá casos no soportados. Lean comprueba enunciados formales y SymPy sirve como comparador para ciertas operaciones algebraicas, pero no se realizó una comparación global de rendimiento. Consultá <code>reproducibility/science/README.md</code> y la guía de validación científica para su alcance exacto. No publiques un benchmark de superioridad sin datos reproducibles.</p>
+<p>Para contribuir, seguí <a href="contributing.html">CONTRIBUTING.md</a>. Una contribución pequeña puede ser un contraejemplo, una corrección de traducción o una prueba que detecte un fallo. Un informe de discrepancia es tan valioso como una demostración. No compartas credenciales, datos sensibles ni contenido ajeno sin permiso.</p>
+</main><footer>Release candidate — scope and limitations / Versión candidata — alcance y limitaciones.</footer></body></html>

@@ -1,0 +1,32 @@
+{
+  "variables": {
+    "x": [
+      -3,
+      3
+    ],
+    "y": [
+      -2,
+      2
+    ]
+  },
+  "derived": {
+    "sum": [
+      "add",
+      "x",
+      "y"
+    ]
+  },
+  "property": [
+    "ge",
+    "sum",
+    0
+  ],
+  "where": [
+    "ge",
+    "x",
+    0
+  ],
+  "campaign": {
+    "limit": 500
+  }
+}

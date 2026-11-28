@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Inicio / Start here | ResearchForge Math</title><style>*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;font:1rem/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172637;background:#f5f7fa}a{color:#075985;text-underline-offset:.18em}a:focus-visible{outline:3px solid #b45309;outline-offset:4px}header{background:#122d40;color:#f5f8fc;padding:1.35rem max(1rem,calc((100% - 76rem)/2));}header strong{display:block;font-size:1.35rem;letter-spacing:.01em}header p{margin:.15rem 0 0;color:#d5e4f1;font-size:.9rem}nav{max-width:76rem;margin:auto;padding:1rem;display:flex;gap:.65rem;flex-wrap:wrap}nav a{font-weight:600;padding:.35rem .7rem;border-radius:.4rem;background:white;border:1px solid #cbd5e1;text-decoration:none}nav a[aria-current=page]{background:#dbeafe;border-color:#597a96}main{max-width:56rem;margin:0 auto 3rem;padding:1.5rem clamp(1rem,4vw,3rem) 3rem;background:#fff;border:1px solid #d7e0e9;border-radius:.8rem}h1,h2,h3{line-height:1.25;color:#15334a;overflow-wrap:anywhere}h1{font-size:clamp(1.75rem,4vw,2.5rem);margin:.35rem 0 1.3rem}h2{font-size:1.5rem;border-top:1px solid #dbe3ea;padding-top:1.5rem;margin-top:2.4rem}h3{font-size:1.15rem}p,li{max-width:76ch}pre{overflow-x:auto;white-space:pre;background:#edf2f7;border-left:4px solid #41657d;padding:1rem;border-radius:.35rem;color:#142d3d;font-size:.89rem;line-height:1.5}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}p code,li code,td code{background:#edf2f7;padding:.1rem .25rem;border-radius:.25rem}pre code{overflow-wrap:normal}table{width:100%;border-collapse:collapse;display:block;overflow:auto;font-size:.94rem}th,td{padding:.65rem;border-bottom:1px solid #d7e0e9;text-align:left;vertical-align:top}th{background:#e8f0f6}aside{background:#edf4f9;border:1px solid #c4d8e8;border-radius:.5rem;padding:.75rem 1rem;margin-bottom:1.5rem}aside p{margin:0 0 .4rem;font-weight:650}aside ul{margin:.2rem 0;padding-left:1.2rem;columns:2}footer{max-width:56rem;margin:1rem auto;padding:0 1rem 2rem;color:#40566c;font-size:.9rem} .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:1rem;z-index:10} @media(max-width:600px){main{margin:0 .5rem 1rem;padding:1rem;border-radius:.3rem}aside ul{columns:1}nav{padding:.6rem}nav a{padding:.3rem .5rem}th,td{padding:.45rem}} @media print{header,nav,footer,.skip,aside{display:none}body{background:white}main{border:0;margin:0;max-width:none;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}h2,h3{break-after:avoid}a{color:inherit}table{display:table}}</style></head><body><a class="skip" href="#main">Skip / Ir al contenido</a><header><strong>ResearchForge Learning</strong><p>3.75.0rc3 · Learning / Aprendizaje · Offline</p></header><nav aria-label="Navigation / Navegación"><a href="index.html">Inicio / Home</a><a href="curso.html">Español</a><a href="course.html">English</a><a href="investigacion.html">Manual ES</a><a href="research.html">Handbook EN</a><a href="science.html">Validation</a><a href="operations.html">40 modes</a><a href="teaching.html">Teaching</a></nav><main id="main"><h1>ResearchForge Math — empezá aquí / start here</h1><aside aria-label="Contents / Contenido"><p>Contenido / Contents</p><ul><li><a href="#section-1">Español</a></li><li><a href="#section-2">English</a></li><li><a href="#section-3">Tested environments / Entornos probados</a></li></ul></aside>
+<p><strong>Versión candidata 3.75.0rc3 / Release candidate 3.75.0rc3.</strong></p>
+<p><a href="index.html">Curso en español / English course</a> — eight lessons, exercises and reproducible examples.</p>
+<h2 id="section-1">Español</h2>
+<p>ResearchForge estudia afirmaciones matemáticas exactas. No requiere cuenta, API, acceso a IA ni conexión después de obtener Python y este paquete.</p>
+<h3>1. Abrí la herramienta</h3>
+<ul>
+<li>Si no tenés Python 3.11 o posterior, obtenelo de <a href="https://www.python.org/downloads/">python.org</a>. Para la ventana gráfica, necesitás Tcl/Tk. En Windows elegí un instalador de Python con Tcl/Tk y el lanzador <code>py</code>. En macOS usá una distribución de Python con Tk; en Linux Tk puede ser un paquete del sistema, por ejemplo <code>python3-tk</code> en algunas distribuciones. El asistente de terminal no necesita Tk.</li>
+<li>Extraé <strong>todo</strong> el ZIP. No ejecutes archivos desde el visor del ZIP. Abrí la carpeta que contiene <code>researchforge_math/</code> y, si tu sistema tiene la asociación adecuada, abrí <code>START_RESEARCHFORGE.py</code> con Python.</li>
+<li>Si no funciona el doble clic, abrí una terminal en la carpeta que contiene <code>researchforge_math/</code>. En Windows podés abrir esa carpeta en el Explorador, escribir <code>cmd</code> en la barra de dirección y presionar Enter. En macOS/Linux abrí una terminal en la carpeta extraída (o usá <code>cd</code> con su ruta entre comillas).</li>
+</ul>
+<p>Windows:</p>
+<pre><code class="language-text">py -3 -B -m researchforge_math studio
+</code></pre>
+<p>macOS/Linux:</p>
+<pre><code class="language-text">python3 -B -m researchforge_math studio
+</code></pre>
+<p>Si no aparece una ventana, sustituí <code>studio</code> por <code>checkup --self-test</code> para diagnosticar el entorno, o por <code>guide</code> para utilizar el menú en terminal. No se descarga nada automáticamente. El flujo de terminal desde código fuente pasó CI nativa en Windows y macOS; la experiencia gráfica y las instrucciones de instalación para principiantes todavía necesitan comprobación externa.</p>
+<h3>2. Tu primer resultado, sin programar</h3>
+<p>En Studio, elegí «Divisibilidad de un producto» y presioná <strong>Analizar</strong>. El resultado esperado es <strong>REFUTADA</strong>, con m=4, x=2, y=2. El producto 4 es divisible por 4, pero ninguno de los dos factores lo es. El programa comprueba cada resto y reproduce el certificado.</p>
+<p>Después elegí «Una implicación verdadera» y «Premisa imposible». La primera se demuestra en el lenguaje soportado. La segunda es vacuamente verdadera: no existe un caso que cumpla su premisa. No deben interpretarse como el mismo tipo de hallazgo.</p>
+<p>Guardá una sesión con <strong>Guardar</strong> y un nombre nuevo; <strong>Abrir</strong> vuelve a comprobar la afirmación, su solicitud y el certificado. Nunca se sobrescribe un archivo existente. El programa no firma digitalmente los informes. Compartir una sesión implica compartir sus datos; revisalos antes de hacerlo.</p>
+<p><strong>Construir</strong> permite combinar hasta dos predicados en la premisa y dos en la conclusión usando listas desplegables. Si preferís escribir, por ejemplo:</p>
+<pre><code class="language-text">m | x*y =&gt; (m | x or m | y)
+(m | x and m | y) =&gt; m^2 | x*y
+(m | x and m | y) =&gt; m | x+y
+</code></pre>
+<p>El dominio es m entero ≥ 2 y variables enteras x, y, z. Se admiten potencias de 1 a 6, monomios de coeficiente ±1 o formas afines (sumas, diferencias, coeficientes enteros de valor absoluto ≤64), <code>!|</code>, <code>not</code>, <code>and</code>, <code>or</code>, paréntesis e implicación <code>=&gt;</code>. También <code>∣</code>, <code>∤</code>, <code>⇒</code>, <code>∧</code>, <code>∨</code>, <code>¬</code>, <code>·</code>, <code>²</code>, <code>³</code> y los operadores <code>y</code>, <code>o</code>, <code>no</code> en contexto lógico. Hasta seis predicados distintos y 512 caracteres. No se acepta una mezcla no lineal de monomios y sumas, código ni texto libre. Revisá la afirmación interpretada.</p>
+<p>El ejemplo de refutación profunda reproduce m=480, x=144, y=1000. Si un presupuesto impide completar el certificado, se informa que no hay resultado verificado. Las cifras de patrones realizables no son un recuento de enteros probados: la cobertura proviene del motor aritmético exacto.</p>
+<p>Atajos: Ctrl+Enter analiza; Ctrl+S guarda; Ctrl+O abre; Ctrl+Shift+V verifica; F1 muestra ayuda. Tab y Shift+Tab recorren los controles principales. En Ayuda podés aumentar/reducir el tamaño del texto de entrada y resultados. No se ha evaluado con lectores de pantalla.</p>
+<h3>3. Investigá tus propios datos</h3>
+<p>Abrí <strong>Explorar datos CSV</strong>. El ejemplo incluido representa si un producto es divisible por 6. Exportá la plantilla para conocer su estructura:</p>
+<pre><code class="language-csv">x,y,target
+1,2,0
+2,3,1
+</code></pre>
+<p>Es solo un fragmento ilustrativo, no una entrada suficiente para generar hipótesis. El CSV real puede contener hasta 2.000 registros, entre 2 y 9 columnas con nombres únicos (letras, números y <code>_</code>), enteros de hasta 18 dígitos, y la columna objetivo con valores 0/1. Codificación UTF-8, separador coma, punto y coma o tabulación. Indicá el nombre del objetivo.</p>
+<table>
+<thead>
+<tr>
+<th>Análisis</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>campaign</code></td>
+<td>Genera y contrasta hasta 10.000 hipótesis dentro de un conjunto de registros. Requiere al menos ocho vectores distintos y ambas clases.</td>
+</tr>
+<tr>
+<td><code>observe</code></td>
+<td>Busca registros con observables iguales y etiquetas distintas. Puede refutar toda una familia de funciones dependientes de esos observables. Requiere ambas clases; permite dos registros contradictorios con los mismos observables.</td>
+</tr>
+<tr>
+<td><code>audit</code></td>
+<td>Congela hipótesis usando un CSV y las contrasta con un segundo CSV. Los observables no pueden solaparse y las columnas deben coincidir en nombre y orden. No garantiza independencia en la procedencia de los datos.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>En los tres casos el resultado se limita a los datos declarados. No certifica la corrección de sus etiquetas ni la verdad universal de una hipótesis.</strong> El modo <code>campaign</code> rechaza etiquetas incompatibles para un mismo vector; usá <code>observe</code> si querés investigar esa contradicción.</p>
+<h3>4. Laboratorio matemático avanzado</h3>
+<p>Abrí <strong>Laboratorio</strong>. Elegí cualquiera de las 40 operaciones originales y ejecutá su ejemplo. Los requisitos previos (bancos, campañas, certificados) se preparan y verifican automáticamente. El estado del motor y su ámbito aparecen junto al resultado. Usá «Ver sesión» para inspeccionar los datos y «Guardar» para conservarlos completos.</p>
+<p>En 13 operaciones está habilitado <strong>Configurar</strong>: permite editar números, vectores y matrices sin JSON. Las demás admiten solicitudes JSON explícitas y, si corresponde, bancos certificados. También podés cargar una sesión de banco previamente guardada en el laboratorio. Las formas usan comas y una fila por línea, con ejemplos ya rellenados y límites conservadores. Sin Tk, <code>lab --configure</code> ofrece las mismas 13 configuraciones en la terminal. No todas las configuraciones acabarán dentro del presupuesto. Los modos que producen registros también permiten exportarlos mediante <strong>Datos CSV</strong>; por ejemplo, <code>gtc-dataset</code> genera un CSV que puede reabrirse en el explorador usando el objetivo <code>root_zero</code>. Ese objetivo no es la propiedad graciosa general.</p>
+<p>Las operaciones de exportación Lean solo generan y reproducen fuente Lean. No la comprueban en su núcleo. Los árboles estudiados son dobles estrellas subdivididas con requisito de raíz cero; no prueban ni refutan GTC general. Ver <code>docs/ACCESSIBILITY.md</code> y <code>docs/OPERATIONS.md</code> para los detalles.</p>
+<h3>5. Alternativa por terminal</h3>
+<p>En las siguientes instrucciones, sustituí <code>python</code> por <code>py -3</code> o <code>python3</code> si tu sistema lo requiere:</p>
+<pre><code class="language-text">python -B -m researchforge_math guide --preset product --save mi_sesion.json
+python -B -m researchforge_math guide --replay mi_sesion.json
+python -B -m researchforge_math guide --claim &quot;m | x^2 =&gt; m | x&quot;
+python -B -m researchforge_math table --demo --analysis campaign
+python -B -m researchforge_math table --demo --analysis observe
+python -B -m researchforge_math table --demo --analysis audit
+python -B -m researchforge_math table --csv entrenamiento.csv --challenge contraste.csv --analysis audit --target clase
+python -B -m researchforge_math lab --list
+python -B -m researchforge_math lab --recipe smallest-counterexample
+python -B -m researchforge_math lab --configure prime --field prime=101
+python -B -m researchforge_math lab --recipe gtc-dataset --export-csv arboles.csv
+python -B -m researchforge_math table --csv arboles.csv --target root_zero --analysis observe
+python -B -m researchforge_math checkup --self-test
+</code></pre>
+<p>Usá nombres de salida nuevos. El comando <code>--help</code> explica opciones, y <code>--lang en</code> cambia el idioma de los asistentes. El código de salida 0 indica reproducción aceptada cuando se ejecuta un análisis; no significa que la afirmación sea verdadera. 2 indica entrada/operación inválida; 3, resultado no verificado o incompleto en el asistente. No todos los modos avanzados tienen la misma semántica de estados.</p>
+<hr />
+<h2 id="section-2">English</h2>
+<p>ResearchForge explores explicit mathematical claims without an AI subscription, account, API key, or internet connection after obtaining Python and this package.</p>
+<h3>1. Open the tool</h3>
+<p>Install Python 3.11+ from <a href="https://www.python.org/downloads/">python.org</a> if necessary. A Python installation with Tcl/Tk is needed for the graphical workspace, not for the terminal guide. On some Linux distributions Tk is a separate system package, such as <code>python3-tk</code>. Extract the <strong>entire</strong> ZIP. Open the directory containing <code>researchforge_math/</code>. Try opening <code>START_RESEARCHFORGE.py</code> with Python; if the file association does not work, open a terminal in that folder and run:</p>
+<ul>
+<li>Windows: <code>py -3 -B -m researchforge_math studio --lang en</code></li>
+<li>macOS/Linux: <code>python3 -B -m researchforge_math studio --lang en</code></li>
+</ul>
+<p>If no graphical window appears, replace <code>studio</code> with <code>checkup --self-test</code> or <code>guide</code>. Source command-line operation passed Windows and macOS CI; native GUI and novice installation experience still need independent checks.</p>
+<h3>2. First result</h3>
+<p>Select Product divisibility and click Analyze. Expected: <strong>REFUTED</strong>, m=4, x=y=2. The product is divisible by 4, neither factor is. The result shows division remainders and the certified truth-pattern counts. Try A true implication and Impossible premise; the latter is vacuously true. Save a session with a new filename, then Open it to replay. Certificates are not digital signatures; session files contain your data.</p>
+<p>Use <strong>Build</strong> to assemble an implication with dropdowns. Or type a formula: <code>m | x*y =&gt; (m | x or m | y)</code>. Try <code>(m | x and m | y) =&gt; m | x+y</code>. Domain: integer m ≥ 2, integer x, y, z. Supports powers 1–6, coefficient ±1 monomials or affine forms (integer coefficients of magnitude ≤64), <code>!|</code>, <code>not</code>, <code>and</code>, <code>or</code>, parentheses and <code>=&gt;</code>. Also Unicode math equivalents and Spanish operators in logical context. Up to six predicates and 512 characters. No arbitrary nonlinear mixes, free-form prose or executable code. Review the interpreted formula before interpreting its result. Budget exhaustion is not a proof or refutation.</p>
+<p>Ctrl+Enter analyzes, Ctrl+S saves, Ctrl+O opens, Ctrl+Shift+V verifies, F1 displays help. Tab and Shift+Tab navigate the main controls. Help includes larger/smaller input and result text. Screen-reader behavior is not yet independently evaluated.</p>
+<h3>3. Own data</h3>
+<p>Open <strong>Explore CSV data</strong>. Try the built-in product-divisibility dataset, then export a template. Import UTF-8 CSV with 2–9 uniquely named columns, integer values up to 18 digits and a 0/1 target column; at most 2,000 records. Comma, semicolon or tab delimiter. <code>campaign</code> generates up to 10,000 hypotheses; at least eight distinct vectors and both labels required. <code>observe</code> finds opposite-label collisions, even two rows with identical features. <code>audit</code> freezes hypotheses on the training file before evaluating a second file with matching columns and disjoint feature vectors. It does not establish independent data provenance.</p>
+<p><strong>All three modes concern the declared data, not universal theorems or independently validated labels.</strong></p>
+<h3>4. Advanced laboratory</h3>
+<p>Open Laboratory to browse all 40 original operations. Each example prepares prerequisites and replays its certificate. Thirteen operations additionally offer numerical forms under Configure or the terminal command <code>lab --configure</code>. Other custom inputs use explicit JSON, plus a compatible certified bank when needed. Modes with records can export them as CSV for the data workspace; for instance the restricted <code>gtc-dataset</code> target is <code>root_zero</code>, not general gracefulness. A saved lab bank session can also be loaded. Exported Lean source is not a Lean kernel proof check. Tree results concern restricted root-zero subdivided double stars, not general GTC. Inspect the full report before drawing conclusions.</p>
+<h3>5. Terminal alternative</h3>
+<p>The Spanish commands above work with <code>--lang en</code>; use your platform's Python launcher. For example <code>python -B -m researchforge_math guide --preset product --lang en</code>, <code>python -B -m researchforge_math table --demo --analysis audit --lang en</code>, <code>python -B -m researchforge_math lab --list --lang en</code>. Exit status 0 means accepted replay when running an analysis, not that the claim is true. Existing outputs are never overwritten.</p>
+<h2 id="section-3">Tested environments / Entornos probados</h2>
+<p>Linux x86-64 with Python 3.13.5 and Tk 8.6 under a virtual X display. The release candidate is <code>3.75.0rc3</code>; use a fresh environment. Older rc1 wrapper certificates and sessions must be replayed with rc1 (see docs/COMPATIBILITY.md). Source command-line CI passed 12 combinations of Linux, Windows and macOS with Python 3.11–3.14. Native GUI coverage outside Linux, assistive technologies and actual independent novice users still require testing. The original 68 engine files are unchanged. Nothing in this guide authorizes publication.</p>
+</main><footer>Release candidate — scope and limitations / Versión candidata — alcance y limitaciones.</footer></body></html>

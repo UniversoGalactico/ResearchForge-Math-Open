@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Operations | ResearchForge Math</title><style>*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;font:1rem/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172637;background:#f5f7fa}a{color:#075985;text-underline-offset:.18em}a:focus-visible{outline:3px solid #b45309;outline-offset:4px}header{background:#122d40;color:#f5f8fc;padding:1.35rem max(1rem,calc((100% - 76rem)/2));}header strong{display:block;font-size:1.35rem;letter-spacing:.01em}header p{margin:.15rem 0 0;color:#d5e4f1;font-size:.9rem}nav{max-width:76rem;margin:auto;padding:1rem;display:flex;gap:.65rem;flex-wrap:wrap}nav a{font-weight:600;padding:.35rem .7rem;border-radius:.4rem;background:white;border:1px solid #cbd5e1;text-decoration:none}nav a[aria-current=page]{background:#dbeafe;border-color:#597a96}main{max-width:56rem;margin:0 auto 3rem;padding:1.5rem clamp(1rem,4vw,3rem) 3rem;background:#fff;border:1px solid #d7e0e9;border-radius:.8rem}h1,h2,h3{line-height:1.25;color:#15334a;overflow-wrap:anywhere}h1{font-size:clamp(1.75rem,4vw,2.5rem);margin:.35rem 0 1.3rem}h2{font-size:1.5rem;border-top:1px solid #dbe3ea;padding-top:1.5rem;margin-top:2.4rem}h3{font-size:1.15rem}p,li{max-width:76ch}pre{overflow-x:auto;white-space:pre;background:#edf2f7;border-left:4px solid #41657d;padding:1rem;border-radius:.35rem;color:#142d3d;font-size:.89rem;line-height:1.5}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}p code,li code,td code{background:#edf2f7;padding:.1rem .25rem;border-radius:.25rem}pre code{overflow-wrap:normal}table{width:100%;border-collapse:collapse;display:block;overflow:auto;font-size:.94rem}th,td{padding:.65rem;border-bottom:1px solid #d7e0e9;text-align:left;vertical-align:top}th{background:#e8f0f6}aside{background:#edf4f9;border:1px solid #c4d8e8;border-radius:.5rem;padding:.75rem 1rem;margin-bottom:1.5rem}aside p{margin:0 0 .4rem;font-weight:650}aside ul{margin:.2rem 0;padding-left:1.2rem;columns:2}footer{max-width:56rem;margin:1rem auto;padding:0 1rem 2rem;color:#40566c;font-size:.9rem} .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:1rem;z-index:10} @media(max-width:600px){main{margin:0 .5rem 1rem;padding:1rem;border-radius:.3rem}aside ul{columns:1}nav{padding:.6rem}nav a{padding:.3rem .5rem}th,td{padding:.45rem}} @media print{header,nav,footer,.skip,aside{display:none}body{background:white}main{border:0;margin:0;max-width:none;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}h2,h3{break-after:avoid}a{color:inherit}table{display:table}}</style></head><body><a class="skip" href="#main">Skip / Ir al contenido</a><header><strong>ResearchForge Learning</strong><p>3.75.0rc3 · Learning / Aprendizaje · Offline</p></header><nav aria-label="Navigation / Navegación"><a href="index.html">Inicio / Home</a><a href="curso.html">Español</a><a href="course.html">English</a><a href="investigacion.html">Manual ES</a><a href="research.html">Handbook EN</a><a href="science.html">Validation</a><a href="operations.html" aria-current="page">40 modes</a><a href="teaching.html">Teaching</a></nav><main id="main"><h1>Operation index</h1><aside aria-label="Contents / Contenido"><p>Contenido / Contents</p><ul><li><a href="#section-1">Examples</a></li></ul></aside>
+<p>All operations use <code>python -B -m researchforge_math run MODE INPUT.json</code>. Use <code>--output</code> to save a new file and <code>verify INPUT.json REPORT.json</code> to replay. Bank-dependent modes additionally require <code>--bank BANK.json</code>; choose <code>--kind</code> when the bank is not monomial divisibility.</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Engine</th>
+<th>Scope</th>
+<th>Bank</th>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>affine</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Affine-form divisibility bank</td>
+</tr>
+<tr>
+<td><code>alternation</code></td>
+<td>M281</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>native</td>
+<td>Alternating observations along a line</td>
+</tr>
+<tr>
+<td><code>asymptotic</code></td>
+<td>M281</td>
+<td><code>literal_affine_rays</code></td>
+<td>none</td>
+<td>native</td>
+<td>Eventual observation equality on affine rays</td>
+</tr>
+<tr>
+<td><code>audit</code></td>
+<td>M280</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>native</td>
+<td>Audit a frozen campaign on disjoint challenge rows</td>
+</tr>
+<tr>
+<td><code>basis</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Synthesize an irredundant logical basis</td>
+</tr>
+<tr>
+<td><code>box</code></td>
+<td>M279</td>
+<td><code>finite_integer_box</code></td>
+<td>none</td>
+<td>native</td>
+<td>Enumerate an explicit finite integer domain</td>
+</tr>
+<tr>
+<td><code>campaign</code></td>
+<td>M279</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>native</td>
+<td>Generate and classify finite-record conjectures</td>
+</tr>
+<tr>
+<td><code>concept</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Synthesize a concept or refute the observable vocabulary</td>
+</tr>
+<tr>
+<td><code>crt</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Exact congruence implication, factored by CRT</td>
+</tr>
+<tr>
+<td><code>decide</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Decide a Boolean expression over a complete bank</td>
+</tr>
+<tr>
+<td><code>discover</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Classify candidate implications over a complete bank</td>
+</tr>
+<tr>
+<td><code>divisibility</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Boolean monomial divisibility bank</td>
+</tr>
+<tr>
+<td><code>freeze</code></td>
+<td>M280</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>replay</td>
+<td>Freeze a training-only conjecture campaign</td>
+</tr>
+<tr>
+<td><code>gaps</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Find prime-power vs composite modulus gaps</td>
+</tr>
+<tr>
+<td><code>gtc-dataset</code></td>
+<td>M279</td>
+<td><code>restricted_root_zero_double_stars_not_GTC</code></td>
+<td>none</td>
+<td>replay</td>
+<td>Generate root-zero double-star records</td>
+</tr>
+<tr>
+<td><code>hybrid</code></td>
+<td>M281</td>
+<td><code>restricted_root_zero_double_stars_not_GTC</code></td>
+<td>none</td>
+<td>native</td>
+<td>Root-zero counterexample to a fixed hybrid observation bank</td>
+</tr>
+<tr>
+<td><code>hybrid-padic</code></td>
+<td>M281</td>
+<td><code>restricted_root_zero_double_stars_not_GTC</code></td>
+<td>none</td>
+<td>native</td>
+<td>Root-zero counterexample including fixed p-adic observations</td>
+</tr>
+<tr>
+<td><code>ideal</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Bounded polynomial identity proof and counterexample search</td>
+</tr>
+<tr>
+<td><code>lean-bank</code></td>
+<td>M281</td>
+<td><code>generated_lean_source_not_kernel_checked</code></td>
+<td>required</td>
+<td>export</td>
+<td>Export a verified valuation-bank Lean source</td>
+</tr>
+<tr>
+<td><code>lean-crt</code></td>
+<td>M281</td>
+<td><code>generated_lean_source_not_kernel_checked</code></td>
+<td>none</td>
+<td>export</td>
+<td>Export verified modular sequents as Lean source</td>
+</tr>
+<tr>
+<td><code>lean-ideal</code></td>
+<td>M281</td>
+<td><code>generated_lean_source_not_kernel_checked</code></td>
+<td>none</td>
+<td>export</td>
+<td>Export polynomial identity Lean source</td>
+</tr>
+<tr>
+<td><code>linear</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Linear-form divisibility bank</td>
+</tr>
+<tr>
+<td><code>minimum-modulus</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Find minimum modulus per truth pattern</td>
+</tr>
+<tr>
+<td><code>modular</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Polynomial congruence bank with fixed moduli</td>
+</tr>
+<tr>
+<td><code>observe</code></td>
+<td>M281</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>native</td>
+<td>Opposite-truth collisions among finite records</td>
+</tr>
+<tr>
+<td><code>periodic</code></td>
+<td>M280</td>
+<td><code>literal_modular_sequents</code></td>
+<td>none</td>
+<td>native</td>
+<td>Certify surviving literal modular implications</td>
+</tr>
+<tr>
+<td><code>pipeline</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>End-to-end discovery, decisions and certificate replay</td>
+</tr>
+<tr>
+<td><code>prime</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Primality certificate</td>
+</tr>
+<tr>
+<td><code>prove</code></td>
+<td>M279</td>
+<td><code>literal_linear_sequent</code></td>
+<td>none</td>
+<td>native</td>
+<td>Prove a selected literal linear implication</td>
+</tr>
+<tr>
+<td><code>prove-batch</code></td>
+<td>M279</td>
+<td><code>literal_linear_sequent</code></td>
+<td>none</td>
+<td>native</td>
+<td>Attempt a bounded batch of linear proofs</td>
+</tr>
+<tr>
+<td><code>ranked</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Rank certified refutations by minimum modulus</td>
+</tr>
+<tr>
+<td><code>refine</code></td>
+<td>M279</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>native</td>
+<td>Refine a finite campaign using its original report</td>
+</tr>
+<tr>
+<td><code>rooted-bank</code></td>
+<td>M281</td>
+<td><code>restricted_root_zero_double_stars_not_GTC</code></td>
+<td>none</td>
+<td>native</td>
+<td>Counterexample to a fixed residue bank for root-zero double stars</td>
+</tr>
+<tr>
+<td><code>rooted-factor</code></td>
+<td>M281</td>
+<td><code>restricted_root_zero_double_stars_not_GTC</code></td>
+<td>none</td>
+<td>native</td>
+<td>Root-zero classification using certified factorization</td>
+</tr>
+<tr>
+<td><code>rooted-hunt</code></td>
+<td>M281</td>
+<td><code>restricted_root_zero_double_stars_not_GTC</code></td>
+<td>none</td>
+<td>native</td>
+<td>Search for a root-zero collision between subdivided double stars</td>
+</tr>
+<tr>
+<td><code>sharp</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Optimal exponent of monomial divisibility</td>
+</tr>
+<tr>
+<td><code>smallest-counterexample</code></td>
+<td>M281</td>
+<td><code>literal_certified_bank</code></td>
+<td>required</td>
+<td>native</td>
+<td>Find the smallest modulus refuting a Boolean expression</td>
+</tr>
+<tr>
+<td><code>threshold</code></td>
+<td>M281</td>
+<td><code>finite_records</code></td>
+<td>none</td>
+<td>native</td>
+<td>Obstructions to polynomial threshold separation on given data</td>
+</tr>
+<tr>
+<td><code>valuation</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Universal monomial divisibility implication</td>
+</tr>
+<tr>
+<td><code>weighted</code></td>
+<td>M281</td>
+<td><code>literal_arithmetic</code></td>
+<td>none</td>
+<td>native</td>
+<td>Affine-form divisibility with powers of the modulus</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-1">Examples</h2>
+<ul>
+<li><code>example demo</code>, then <code>run pipeline</code>: small complete demonstration.</li>
+<li><code>example divisibility-small</code>, then <code>run divisibility</code>: build a bank; <code>example decide</code>, then <code>run decide ... --bank BANK.json</code>: ask a Boolean question.</li>
+<li><code>example crt-false</code> / <code>crt-true</code>: a refuted/proved literal modular implication.</li>
+<li><code>example campaign</code>, <code>run freeze</code>: produce finite conjecture evidence; <code>audit</code> requires a disjoint challenge and the raw frozen certificate.</li>
+<li><code>example boolean_bank</code>, <code>linear_bank</code>, <code>affine_bank</code>, <code>weighted_bank</code>: larger benchmarks, with optional budgets.</li>
+<li><code>example rooted-factor</code>, <code>rooted-hunt</code>, <code>rooted-bank</code>, <code>hybrid_large</code>, <code>hybrid_padic</code>: restricted root-zero problems, not GTC.</li>
+</ul>
+<p>The M279–M281 source documentation and fixtures remain under <code>_engine/</code> for exact reference. <code>native</code> means the historical certificate verifier is used; <code>replay</code> means a result is independently regenerated or reconstructed according to the adapter; <code>export</code> means text generation is replayed, not Lean kernel checking. No mode implicitly understands natural-language mathematics.</p>
+</main><footer>Release candidate — scope and limitations / Versión candidata — alcance y limitaciones.</footer></body></html>

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+results/
+local-results/
+*.whl
+
+wheel-check/
+ci-evidence/

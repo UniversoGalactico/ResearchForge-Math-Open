@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Validación científica / Scientific validation | ResearchForge Math</title><style>*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;font:1rem/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172637;background:#f5f7fa}a{color:#075985;text-underline-offset:.18em}a:focus-visible{outline:3px solid #b45309;outline-offset:4px}header{background:#122d40;color:#f5f8fc;padding:1.35rem max(1rem,calc((100% - 76rem)/2));}header strong{display:block;font-size:1.35rem;letter-spacing:.01em}header p{margin:.15rem 0 0;color:#d5e4f1;font-size:.9rem}nav{max-width:76rem;margin:auto;padding:1rem;display:flex;gap:.65rem;flex-wrap:wrap}nav a{font-weight:600;padding:.35rem .7rem;border-radius:.4rem;background:white;border:1px solid #cbd5e1;text-decoration:none}nav a[aria-current=page]{background:#dbeafe;border-color:#597a96}main{max-width:56rem;margin:0 auto 3rem;padding:1.5rem clamp(1rem,4vw,3rem) 3rem;background:#fff;border:1px solid #d7e0e9;border-radius:.8rem}h1,h2,h3{line-height:1.25;color:#15334a;overflow-wrap:anywhere}h1{font-size:clamp(1.75rem,4vw,2.5rem);margin:.35rem 0 1.3rem}h2{font-size:1.5rem;border-top:1px solid #dbe3ea;padding-top:1.5rem;margin-top:2.4rem}h3{font-size:1.15rem}p,li{max-width:76ch}pre{overflow-x:auto;white-space:pre;background:#edf2f7;border-left:4px solid #41657d;padding:1rem;border-radius:.35rem;color:#142d3d;font-size:.89rem;line-height:1.5}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}p code,li code,td code{background:#edf2f7;padding:.1rem .25rem;border-radius:.25rem}pre code{overflow-wrap:normal}table{width:100%;border-collapse:collapse;display:block;overflow:auto;font-size:.94rem}th,td{padding:.65rem;border-bottom:1px solid #d7e0e9;text-align:left;vertical-align:top}th{background:#e8f0f6}aside{background:#edf4f9;border:1px solid #c4d8e8;border-radius:.5rem;padding:.75rem 1rem;margin-bottom:1.5rem}aside p{margin:0 0 .4rem;font-weight:650}aside ul{margin:.2rem 0;padding-left:1.2rem;columns:2}footer{max-width:56rem;margin:1rem auto;padding:0 1rem 2rem;color:#40566c;font-size:.9rem} .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;padding:1rem;z-index:10} @media(max-width:600px){main{margin:0 .5rem 1rem;padding:1rem;border-radius:.3rem}aside ul{columns:1}nav{padding:.6rem}nav a{padding:.3rem .5rem}th,td{padding:.45rem}} @media print{header,nav,footer,.skip,aside{display:none}body{background:white}main{border:0;margin:0;max-width:none;padding:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}h2,h3{break-after:avoid}a{color:inherit}table{display:table}}</style></head><body><a class="skip" href="#main">Skip / Ir al contenido</a><header><strong>ResearchForge Learning</strong><p>3.75.0rc3 · Learning / Aprendizaje · Offline</p></header><nav aria-label="Navigation / Navegación"><a href="index.html">Inicio / Home</a><a href="curso.html">Español</a><a href="course.html">English</a><a href="investigacion.html">Manual ES</a><a href="research.html">Handbook EN</a><a href="science.html" aria-current="page">Validation</a><a href="operations.html">40 modes</a><a href="teaching.html">Teaching</a></nav><main id="main"><h1>Scientific validation / Validación científica</h1><aside aria-label="Contents / Contenido"><p>Contenido / Contents</p><ul><li><a href="#section-1">Try it / Probalo</a></li><li><a href="#section-2">Interpret reports / Cómo leer un resultado</a></li><li><a href="#section-3">Reference methods / Métodos</a></li><li><a href="#section-4">Budgets and provenance / Presupuestos y procedencia</a></li></ul></aside>
+<p>The 68 original engine files remain unchanged. The new audit is a second implementation, not external peer review, a new theorem about GTC, or a substitute for checking the translation of a problem into the engine's language.</p>
+<h2 id="section-1">Try it / Probalo</h2>
+<p>From the extracted source directory, or use the equivalent installed <code>researchforge-math</code> command:</p>
+<pre><code class="language-sh">python -B -m researchforge_math example crt-false --output question.json
+python -B -m researchforge_math run crt question.json --output report.json
+python -B -m researchforge_math science question.json report.json --output audit.json
+python -B -m researchforge_math science-lean question.json report.json --output refutation.lean
+</code></pre>
+<p>The first audit repeats the original certificate verifier and runs an independent full-period residue check, if the declared budget permits. It verifies the <em>literal</em> sequent. <code>science-lean</code> exports a Lean file but does not run Lean. With a separately obtained trusted Lean 4 toolchain, run <code>lean refutation.lean</code> and inspect the axiom report. The private validation used Lean 4.36.0; only those exact checked sources have demonstrated kernel acceptance in that run.</p>
+<p>En español: el primer comando crea el problema, el segundo genera un informe y el tercero lo contrasta de manera independiente. El cuarto exporta código Lean, pero no lo verifica en Lean. No hace falta instalar Lean ni SymPy para usar el núcleo o la auditoría científica local. El presupuesto de búsqueda puede agotarse: no se transforma en una prueba.</p>
+<h2 id="section-2">Interpret reports / Cómo leer un resultado</h2>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>Interpretation / Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finite records or box</td>
+<td>Only the declared samples or complete finite box; not an unbounded theorem. Solo los registros o la caja finita declarada.</td>
+</tr>
+<tr>
+<td>Explicit integer witness</td>
+<td>Refutes exactly the encoded universal implication when premise and negated conclusion hold. Refutación de la afirmación literal.</td>
+</tr>
+<tr>
+<td>Native replay</td>
+<td>Validity of the relevant certificate in its scope; not every descriptive field or timing counter.</td>
+</tr>
+<tr>
+<td>Independent complete reference</td>
+<td>Agreement of two algorithmic paths on the specified mathematical language or certificate. The math model itself must still be correct.</td>
+</tr>
+<tr>
+<td>Independent bounded reference</td>
+<td>Partial evidence only. A bounded search does not imply minimality or universal completeness.</td>
+</tr>
+<tr>
+<td>Lean source generation</td>
+<td>Text generated, not a kernel proof.</td>
+</tr>
+<tr>
+<td>Lean kernel acceptance</td>
+<td>The literal formal statement compiles with the stated toolchain and permitted axioms. It does not certify an unformalized translation or all other results.</td>
+</tr>
+<tr>
+<td>External scientific review</td>
+<td>Not performed in this phase.</td>
+</tr>
+</tbody>
+</table>
+<p><code>native_replay.verified</code> is a Boolean from the original mathematical interface. A false value stops the audit. <code>reference.status</code> can be <code>REFERENCE_AGREES</code>, <code>REFERENCE_PARTIAL</code>, <code>DISCREPANCY</code>, <code>UNKNOWN_REFERENCE_BUDGET</code>, <code>UNKNOWN_REFERENCE_TIMEOUT</code>, <code>UNKNOWN_REFERENCE_RESOURCE</code>, <code>REFERENCE_ERROR</code>, or another explicit non-success state. <code>status=AUDIT_AVAILABLE</code> <strong>alone does not mean success</strong>; read the reference status, <code>claim_scope</code>, <code>coverage</code>, and all subchecks. <code>UNTRUSTED_DESCRIPTIVE_FIELDS</code> identifies discrepancies in selected report metadata. <code>SCIENTIFIC_DISCREPANCY</code> is a failed independent check, not automatic proof that the original theorem is false. The CLI exits 0 only for an available agreeing audit, 3 for an available incomplete reference, 2 for rejected or discrepant input. Even an agreeing audit has the declared coverage, not a claim of independent peer review.</p>
+<p>En español: <code>REFERENCE_AGREES</code> significa acuerdo en el alcance indicado; <code>REFERENCE_PARTIAL</code> y <code>UNKNOWN_*</code> son inconclusos. <code>UNTRUSTED_DESCRIPTIVE_FIELDS</code> señala campos informativos que no quedaron respaldados. Una discrepancia obliga a investigar ambas implementaciones. Nunca confundir <code>AUDIT_AVAILABLE</code> con demostración. La salida incluye <code>kernel_checked=false</code> porque este comando no llama al núcleo de Lean.</p>
+<h2 id="section-3">Reference methods / Métodos</h2>
+<ul>
+<li>Congruences: direct enumeration on the complete common residue period; separate factor/component checks for local SAT and UNSAT reports.</li>
+<li>Monomial divisibility: rational arrangement vertices with a positive slack coordinate, exact integer exponent layers, meet closure and minimum products of distinct primes.</li>
+<li>Linear, affine and weighted banks: Bareiss minors, inclusion-exclusion, exact eventual counting polynomials, exceptional primes and a complete local-to-global minimum calculation when the budget allows it. Otherwise an explicitly bounded prefix or unknown.</li>
+<li>Basis and concepts: direct ternary marginals; independent forward set-cover DP for an optimal DNF in a fixed vocabulary.</li>
+<li>Certificates: rational primal-dual equality, integer cut trees, sparse polynomial identities and explicit witnesses, bottom-up element-order proof of primality.</li>
+<li>Rooted trees: direct label enumeration for small instances, periodic point extraction by repeated squaring for orbit models, independent divisor/label and observation checks for large instances. The latter remain conditional on the documented GTRE T6 classification. Not GTC.</li>
+<li>Affine rays: full residue table and Newton interpolation, not native expansion. Equal observations alone do not certify the truth of an undeclared target property.</li>
+<li>Finite-record campaigns: direct record evaluation, exact support/violation counts and disjoint challenge checks. No promotion to universal proof.</li>
+</ul>
+<p>Reference entry points cover the 37 non-export operations, with budgets and mode-specific coverage. The three pre-existing Lean export modes have source-replay semantics, not independent kernel verification. The new <code>science-lean</code> exporter covers <code>crt</code>, <code>valuation</code>, <code>sharp</code>, <code>prove</code>, and <code>prove-batch</code> (single-goal literal cut sequents). It has an independent common-period table limit of 4096 assignments for true modular sequents. The valuation-to-divisibility and feature-to-linear-row bridges are not formalized by this exporter.</p>
+<h2 id="section-4">Budgets and provenance / Presupuestos y procedencia</h2>
+<p><code>--max-work</code> defaults to 200000; up to 100000000 reference work units. Work units are algorithm-specific, not seconds or a count of all elementary operations. <code>--seconds</code> and <code>--memory-mib</code> follow the existing interface ranges; native replay and reference have <strong>separate</strong> wall-clock budgets, and POSIX resource limits apply per worker where supported. Parent-process parsing and copying also use resources. Reference source files are copied to a separate temporary worker with an identifying hash. No network, no untrusted code execution, no automatic publication. This is not a security sandbox. The source/report hashes are consistency checks, not signatures, ownership evidence, or a guarantee of independent authorship.</p>
+<p>For example, the complete historical ten-predicate banks need higher work budgets than tiny examples. The reference can be slower than the original solver; that is intentional. Some high-dimensional problems remain outside the budget. <code>REFERENCE_AGREES</code> does not certify the novelty of an assertion, the absence of all bugs, or the interpretation of an arbitrary user problem.</p>
+<p>Para reproducir las campañas de auditoría, ver <code>reproducibility/science/README.md</code> en la distribución. SymPy es opcional y solo se usó como comparador externo en algunas pruebas de auditoría; el motor instalado no depende de él. El ejecutable de Lean no se incluye. En esta auditoría científica histórica no se verificaron Windows/macOS nativos ni se solicitó revisión por un matemático externo. La CI posterior de rc3 contrastó las operaciones de código fuente en ambos sistemas; no constituye revisión matemática externa.</p>
+</main><footer>Release candidate — scope and limitations / Versión candidata — alcance y limitaciones.</footer></body></html>

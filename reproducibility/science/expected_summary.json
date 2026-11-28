@@ -1,0 +1,787 @@
+{
+  "scope": "Repeated Phase 4 deterministic reference counts and results; time and interpreter fields excluded; not peer review or novelty evidence",
+  "expected": {
+    "adversarial_affine-exhaustive.json": {
+      "suite": "affine-exhaustive",
+      "seed": 402691,
+      "requested": 0,
+      "counts": {
+        "cases": 2925,
+        "patterns": 12744
+      },
+      "failures": [],
+      "complete": true
+    },
+    "adversarial_crt-exhaustive.json": {
+      "suite": "crt-exhaustive",
+      "seed": 402691,
+      "requested": 0,
+      "counts": {
+        "cases": 93240,
+        "REFUTED_INTEGER_SEQUENT": 64018,
+        "PROVED_PERIODIC_SEQUENT": 16082,
+        "PROVED_VACUOUS_SEQUENT": 13140
+      },
+      "failures": [],
+      "complete": true
+    },
+    "adversarial_cuts.json": {
+      "suite": "cuts",
+      "seed": 402691,
+      "requested": 1200,
+      "counts": {
+        "cases": 1200,
+        "PROVED": 810,
+        "vectors": 181569,
+        "independent_trees_or_witnesses": 1200,
+        "REFUTED": 390
+      },
+      "failures": [],
+      "complete": true
+    },
+    "adversarial_ideal.json": {
+      "suite": "ideal",
+      "seed": 402691,
+      "requested": 600,
+      "counts": {
+        "cases": 600,
+        "PROVED_POLYNOMIAL_DIVISIBILITY": 276,
+        "vectors": 60144,
+        "REFUTED_POLYNOMIAL_DIVISIBILITY": 311,
+        "UNKNOWN_WITH_PROOF_CLASS_INFORMATION": 13
+      },
+      "failures": [],
+      "complete": true
+    },
+    "adversarial_monomial-exhaustive.json": {
+      "suite": "monomial-exhaustive",
+      "seed": 402691,
+      "requested": 0,
+      "counts": {
+        "cases": 987,
+        "patterns": 4041,
+        "local_patterns": 4022
+      },
+      "failures": [],
+      "complete": true
+    },
+    "adversarial_threshold.json": {
+      "suite": "threshold",
+      "seed": 402691,
+      "requested": 800,
+      "counts": {
+        "cases": 800,
+        "REFUTED_POLYNOMIAL_THRESHOLD_CLASS": 296,
+        "FINITE_SEPARATOR": 504
+      },
+      "failures": [],
+      "complete": true
+    },
+    "adversarial_weighted-targeted.json": {
+      "suite": "weighted-targeted",
+      "seed": 402691,
+      "requested": 800,
+      "counts": {
+        "cases": 800,
+        "patterns": 11412
+      },
+      "failures": [],
+      "complete": true
+    },
+    "affine.json": {
+      "suite": "affine",
+      "requested": 300,
+      "seed": 281042,
+      "counts": {
+        "cases": 300,
+        "moduli": 12300,
+        "pattern_counts": 264286,
+        "direct_vectors": 102977,
+        "minimum_witness_counts": 4177
+      },
+      "status_counts": {
+        "COMPLETE": 300
+      },
+      "failures": [],
+      "finished": true
+    },
+    "complete_minima.json": {
+      "seed": 81403,
+      "requested": 240,
+      "counts": {
+        "cases": 240,
+        "patterns": 2360,
+        "linear": 80,
+        "affine": 80,
+        "weighted": 80
+      },
+      "maxima": {
+        "work_used": 97997,
+        "generic_root_bound": 26,
+        "exceptional_primes": 23,
+        "primes_checked": 28,
+        "max_exponent_checked": 16,
+        "local_minima": 719
+      },
+      "failures": []
+    },
+    "crt.json": {
+      "suite": "crt",
+      "requested": 1600,
+      "seed": 281040,
+      "counts": {
+        "cases": 1418,
+        "assignments": 2187005,
+        "reference_budget": 182
+      },
+      "status_counts": {
+        "PROVED_VACUOUS_SEQUENT": 671,
+        "REFUTED_INTEGER_SEQUENT": 596,
+        "PROVED_PERIODIC_SEQUENT": 151
+      },
+      "failures": [],
+      "finished": true
+    },
+    "crt_extended2_0.json": {
+      "variables": 2,
+      "moduli": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "period": 120,
+      "reference_rows": 14400,
+      "atoms": 140,
+      "shard": 0,
+      "shards": 4,
+      "counts": {
+        "cases": 691040,
+        "REFUTED_INTEGER_SEQUENT": 472939,
+        "PROVED_PERIODIC_SEQUENT": 106381,
+        "PROVED_VACUOUS_SEQUENT": 111720
+      },
+      "failures": []
+    },
+    "crt_extended2_1.json": {
+      "variables": 2,
+      "moduli": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "period": 120,
+      "reference_rows": 14400,
+      "atoms": 140,
+      "shard": 1,
+      "shards": 4,
+      "counts": {
+        "cases": 691040,
+        "REFUTED_INTEGER_SEQUENT": 471574,
+        "PROVED_PERIODIC_SEQUENT": 107186,
+        "PROVED_VACUOUS_SEQUENT": 112280
+      },
+      "failures": []
+    },
+    "crt_extended2_2.json": {
+      "variables": 2,
+      "moduli": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "period": 120,
+      "reference_rows": 14400,
+      "atoms": 140,
+      "shard": 2,
+      "shards": 4,
+      "counts": {
+        "cases": 691040,
+        "PROVED_PERIODIC_SEQUENT": 107278,
+        "REFUTED_INTEGER_SEQUENT": 473442,
+        "PROVED_VACUOUS_SEQUENT": 110320
+      },
+      "failures": []
+    },
+    "crt_extended2_3.json": {
+      "variables": 2,
+      "moduli": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "period": 120,
+      "reference_rows": 14400,
+      "atoms": 140,
+      "shard": 3,
+      "shards": 4,
+      "counts": {
+        "cases": 690760,
+        "REFUTED_INTEGER_SEQUENT": 470546,
+        "PROVED_PERIODIC_SEQUENT": 106814,
+        "PROVED_VACUOUS_SEQUENT": 113400
+      },
+      "failures": []
+    },
+    "crt_extended3_0.json": {
+      "variables": 3,
+      "moduli": [
+        2,
+        3,
+        4
+      ],
+      "period": 12,
+      "reference_rows": 1728,
+      "atoms": 108,
+      "shard": 0,
+      "shards": 4,
+      "counts": {
+        "cases": 317952,
+        "REFUTED_INTEGER_SEQUENT": 264813,
+        "PROVED_PERIODIC_SEQUENT": 32187,
+        "PROVED_VACUOUS_SEQUENT": 20952
+      },
+      "failures": []
+    },
+    "crt_extended3_1.json": {
+      "variables": 3,
+      "moduli": [
+        2,
+        3,
+        4
+      ],
+      "period": 12,
+      "reference_rows": 1728,
+      "atoms": 108,
+      "shard": 1,
+      "shards": 4,
+      "counts": {
+        "cases": 317952,
+        "REFUTED_INTEGER_SEQUENT": 265193,
+        "PROVED_PERIODIC_SEQUENT": 32239,
+        "PROVED_VACUOUS_SEQUENT": 20520
+      },
+      "failures": []
+    },
+    "crt_extended3_2.json": {
+      "variables": 3,
+      "moduli": [
+        2,
+        3,
+        4
+      ],
+      "period": 12,
+      "reference_rows": 1728,
+      "atoms": 108,
+      "shard": 2,
+      "shards": 4,
+      "counts": {
+        "cases": 317952,
+        "PROVED_PERIODIC_SEQUENT": 32049,
+        "REFUTED_INTEGER_SEQUENT": 264087,
+        "PROVED_VACUOUS_SEQUENT": 21816
+      },
+      "failures": []
+    },
+    "crt_extended3_3.json": {
+      "variables": 3,
+      "moduli": [
+        2,
+        3,
+        4
+      ],
+      "period": 12,
+      "reference_rows": 1728,
+      "atoms": 108,
+      "shard": 3,
+      "shards": 4,
+      "counts": {
+        "cases": 317736,
+        "REFUTED_INTEGER_SEQUENT": 263518,
+        "PROVED_PERIODIC_SEQUENT": 31970,
+        "PROVED_VACUOUS_SEQUENT": 22248
+      },
+      "failures": []
+    },
+    "historical_banks.json": {
+      "arrangement_crosschecks": {
+        "cases": 100,
+        "all_match": true
+      },
+      "boolean": {
+        "status": "COMPLETE_REFERENCE",
+        "match": true,
+        "local_patterns": 31,
+        "global_patterns": 64,
+        "work_used": 7467,
+        "hyperplanes": 26,
+        "nonsingular_vertices": 1825,
+        "accepted_vertex_occurrences": 506
+      },
+      "linear": {
+        "status": "COMPLETE_REFERENCE",
+        "match": true,
+        "global_patterns": 50,
+        "minimum_moduli": 50,
+        "work_used": 9941000,
+        "generic_root_bound": 52,
+        "exceptional_primes": 2,
+        "primes_checked": 25,
+        "max_exponent_checked": 7,
+        "local_minima": 746
+      },
+      "affine": {
+        "status": "COMPLETE_REFERENCE",
+        "match": true,
+        "global_patterns": 43,
+        "minimum_moduli": 43,
+        "work_used": 7446669,
+        "generic_root_bound": 32,
+        "exceptional_primes": 3,
+        "primes_checked": 21,
+        "max_exponent_checked": 6,
+        "local_minima": 538
+      },
+      "weighted": {
+        "status": "COMPLETE_REFERENCE",
+        "match": true,
+        "global_patterns": 36,
+        "minimum_moduli": 36,
+        "work_used": 4840169,
+        "generic_root_bound": 12,
+        "exceptional_primes": 1,
+        "primes_checked": 15,
+        "max_exponent_checked": 4,
+        "local_minima": 399
+      }
+    },
+    "historical_classification.json": {
+      "scope": "classification relative to supplied truth-pattern sets only",
+      "banks": {
+        "boolean": {
+          "candidates": 393660,
+          "counts": {
+            "REFUTED": 96256,
+            "PROVED_NONVACUOUS": 38912,
+            "VACUOUS": 258492
+          },
+          "minimal": 71,
+          "stored_minimal": 71,
+          "patterns": 64,
+          "stored_refutation_examples": 100,
+          "match": true
+        },
+        "linear": {
+          "candidates": 393660,
+          "counts": {
+            "REFUTED": 106600,
+            "PROVED_NONVACUOUS": 51020,
+            "VACUOUS": 236040
+          },
+          "minimal": 774,
+          "stored_minimal": 774,
+          "patterns": 50,
+          "stored_refutation_examples": 100,
+          "match": true
+        },
+        "affine": {
+          "candidates": 393660,
+          "counts": {
+            "REFUTED": 94143,
+            "PROVED_NONVACUOUS": 46251,
+            "VACUOUS": 253266
+          },
+          "minimal": 430,
+          "stored_minimal": 430,
+          "patterns": 43,
+          "stored_refutation_examples": 100,
+          "match": true
+        },
+        "weighted": {
+          "candidates": 393660,
+          "counts": {
+            "REFUTED": 81040,
+            "PROVED_NONVACUOUS": 41600,
+            "VACUOUS": 271020
+          },
+          "minimal": 260,
+          "stored_minimal": 260,
+          "patterns": 36,
+          "stored_refutation_examples": 100,
+          "match": true
+        }
+      },
+      "total_candidates": 1574640,
+      "all_match": true
+    },
+    "historical_literals.json": {
+      "counts": {
+        "cases": 979,
+        "PROVED_PERIODIC_SEQUENT": 973,
+        "assignments": 6515640,
+        "rescued": 125,
+        "component_sets_checked": 979,
+        "REFUTED_INTEGER_SEQUENT": 6,
+        "historical_concrete_collisions": 2
+      },
+      "failures": [],
+      "skipped_component_checks": []
+    },
+    "historical_rankings.json": {
+      "linear": {
+        "match": true,
+        "refuted": 106600,
+        "minimum_modulus_histogram": [
+          [
+            2,
+            38561
+          ],
+          [
+            3,
+            38501
+          ],
+          [
+            4,
+            22880
+          ],
+          [
+            5,
+            4121
+          ],
+          [
+            6,
+            2537
+          ]
+        ],
+        "minimum_prime_count_histogram": [
+          [
+            1,
+            106600
+          ]
+        ],
+        "threshold_irredundant_count": 2376,
+        "prime_threshold_irredundant_count": 20,
+        "minima": 50,
+        "max_minimum_modulus": 6,
+        "max_minimum_prime_count": 1,
+        "top_entries_checked": 40,
+        "work_used": 10444909
+      },
+      "affine": {
+        "match": true,
+        "refuted": 94143,
+        "minimum_modulus_histogram": [
+          [
+            2,
+            20235
+          ],
+          [
+            3,
+            33630
+          ],
+          [
+            4,
+            23980
+          ],
+          [
+            5,
+            10175
+          ],
+          [
+            6,
+            4247
+          ],
+          [
+            8,
+            1395
+          ],
+          [
+            10,
+            481
+          ]
+        ],
+        "minimum_prime_count_histogram": [
+          [
+            1,
+            94143
+          ]
+        ],
+        "threshold_irredundant_count": 2345,
+        "prime_threshold_irredundant_count": 20,
+        "minima": 43,
+        "max_minimum_modulus": 10,
+        "max_minimum_prime_count": 1,
+        "top_entries_checked": 40,
+        "work_used": 7943410
+      },
+      "weighted": {
+        "match": true,
+        "refuted": 81040,
+        "minimum_modulus_histogram": [
+          [
+            2,
+            42050
+          ],
+          [
+            3,
+            34943
+          ],
+          [
+            4,
+            4047
+          ]
+        ],
+        "minimum_prime_count_histogram": [
+          [
+            1,
+            81040
+          ]
+        ],
+        "threshold_irredundant_count": 796,
+        "prime_threshold_irredundant_count": 20,
+        "minima": 36,
+        "max_minimum_modulus": 4,
+        "max_minimum_prime_count": 1,
+        "top_entries_checked": 40,
+        "work_used": 5329742
+      },
+      "divisibility": {
+        "match": true,
+        "refuted": 96256,
+        "minimum_modulus_histogram": [
+          [
+            2,
+            30313
+          ],
+          [
+            4,
+            20775
+          ],
+          [
+            6,
+            13745
+          ],
+          [
+            8,
+            6739
+          ],
+          [
+            12,
+            12408
+          ],
+          [
+            16,
+            2104
+          ],
+          [
+            24,
+            2540
+          ],
+          [
+            32,
+            1216
+          ],
+          [
+            36,
+            2656
+          ],
+          [
+            48,
+            896
+          ],
+          [
+            64,
+            832
+          ],
+          [
+            96,
+            1104
+          ],
+          [
+            120,
+            240
+          ],
+          [
+            192,
+            448
+          ],
+          [
+            480,
+            240
+          ]
+        ],
+        "minimum_prime_count_histogram": [
+          [
+            1,
+            69568
+          ],
+          [
+            2,
+            26208
+          ],
+          [
+            3,
+            480
+          ]
+        ],
+        "threshold_irredundant_count": 1303,
+        "prime_threshold_irredundant_count": 263,
+        "minima": 64,
+        "max_minimum_modulus": 480,
+        "max_minimum_prime_count": 3,
+        "top_entries_checked": 40,
+        "work_used": 543470
+      },
+      "monomial_minima_match": true,
+      "gaps": {
+        "match": true,
+        "counts": {
+          "REFUTABLE_BY_PRIME_POWER": 69568,
+          "LOCAL_TRUE_GLOBAL_FALSE": 7616,
+          "LOCAL_VACUOUS_GLOBAL_FALSE": 19072
+        },
+        "gap_laws_by_minimum_primes": {
+          "2": 26208,
+          "3": 480
+        },
+        "global_patterns_by_minimum_primes": {
+          "1": 31,
+          "2": 31,
+          "3": 2
+        }
+      },
+      "all_match": true
+    },
+    "monomial.json": {
+      "suite": "monomial",
+      "requested": 100,
+      "seed": 281043,
+      "counts": {
+        "cases": 100,
+        "vertices_attempted": 98160
+      },
+      "status_counts": {
+        "COMPLETE": 100
+      },
+      "failures": [],
+      "finished": true
+    },
+    "observe.json": {
+      "suite": "observe",
+      "requested": 400,
+      "seed": 281044,
+      "counts": {
+        "cases": 400,
+        "subsets": 46536
+      },
+      "status_counts": {},
+      "failures": [],
+      "finished": true
+    },
+    "polynomial.json": {
+      "suite": "polynomial",
+      "requested": 1000,
+      "seed": 281041,
+      "counts": {
+        "cases": 795,
+        "assignments": 1520020,
+        "reference_budget": 205
+      },
+      "status_counts": {
+        "COMPLETE": 795
+      },
+      "failures": [],
+      "finished": true
+    },
+    "prime.json": {
+      "suite": "prime",
+      "requested": 1000,
+      "seed": 281046,
+      "counts": {
+        "cases": 1000,
+        "certified_primes": 382,
+        "composite_no_certificate": 618
+      },
+      "status_counts": {},
+      "failures": [],
+      "finished": true
+    },
+    "rooted.json": {
+      "suite": "rooted",
+      "requested": 16,
+      "seed": 281045,
+      "counts": {
+        "labelings": 458514,
+        "cases": 91
+      },
+      "status_counts": {},
+      "failures": [],
+      "finished": true
+    },
+    "smith.json": {
+      "suite": "smith",
+      "requested": 1500,
+      "seed": 281047,
+      "counts": {
+        "cases": 1500
+      },
+      "status_counts": {},
+      "failures": [],
+      "finished": true
+    },
+    "structural_concepts.json": {
+      "suite": "concepts",
+      "seed": 29204,
+      "counts": {
+        "bases": 600,
+        "prime_clauses": 3474,
+        "concepts": 2683,
+        "REFUTED_OBSERVABLE_VOCABULARY": 2146,
+        "OPTIMAL_DNF": 537
+      },
+      "failures": []
+    },
+    "structural_orbit.json": {
+      "suite": "orbit",
+      "seed": 29204,
+      "counts": {
+        "moduli": 347,
+        "oriented_leaf_counts": 60378,
+        "work": 171895337
+      },
+      "failures": []
+    },
+    "structural_prime.json": {
+      "suite": "prime",
+      "seed": 29204,
+      "counts": {
+        "attempts": 300,
+        "certificates": 300,
+        "negative_controls": 300
+      },
+      "failures": []
+    },
+    "structural_rays.json": {
+      "suite": "rays",
+      "seed": 29204,
+      "counts": {
+        "cases": 2500,
+        "EVENTUAL_COLLISION_PROGRESSION": 1154,
+        "NO_MODULAR_COLLISION": 771,
+        "EVENTUAL_SIGN_DISTINCTION": 575
+      },
+      "failures": []
+    }
+  }
+}
